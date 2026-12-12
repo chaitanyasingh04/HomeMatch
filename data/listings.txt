@@ -1,0 +1,79 @@
+1. Neighborhood: Upper East Side, Manhattan, NY
+Price: $2,500,000
+Bedrooms: 3
+Bathrooms: 2
+Size: 2,000 sqft
+Description: Beautifully renovated penthouse with stunning views of Central Park. Modern kitchen, spacious living area, and luxurious master suite.
+Neighborhood Description: Known for its upscale shops, fine dining, and cultural institutions, the Upper East Side is a prestigious and affluent neighborhood in Manhattan.
+
+2. Neighborhood: Venice Beach, Los Angeles, CA
+Price: $1,200,000
+Bedrooms: 2
+Bathrooms: 1
+Size: 1,200 sqft
+Description: Charming beach bungalow just steps from the sand. Open floor plan, outdoor patio, and ocean views.
+Neighborhood Description: Venice Beach is a vibrant and eclectic neighborhood known for its bohemian atmosphere, street performers, and trendy shops and restaurants.
+
+3. Neighborhood: Buckhead, Atlanta, GA
+Price: $800,000
+Bedrooms: 4
+Bathrooms: 3
+Size: 3,500 sqft
+Description: Elegant colonial-style home with a spacious backyard and updated kitchen. Perfect for entertaining guests.
+Neighborhood Description: Buckhead is a prestigious neighborhood in Atlanta known for its upscale shopping malls, luxury boutiques, and fine dining restaurants.
+
+4. Neighborhood: South Beach, Miami, FL
+Price: $1,500,000
+Bedrooms: 1
+Bathrooms: 1.5
+Size: 1,000 sqft
+Description: Luxurious condo with panoramic views of the ocean. High-end finishes, modern appliances, and access to a rooftop pool.
+Neighborhood Description: South Beach is a popular tourist destination known for its beautiful beaches, vibrant nightlife, and Art Deco architecture.
+
+5. Neighborhood: Capitol Hill, Washington D.C.
+Price: $900,000
+Bedrooms: 3
+Bathrooms: 2.5
+Size: 2,300 sqft
+Description: Historic row house with original details and modern updates. Spacious bedrooms, gourmet kitchen, and private backyard.
+Neighborhood Description: Capitol Hill is a historic neighborhood in D.C. known for its iconic landmarks, government buildings, and charming row houses.
+
+6. Neighborhood: Pacific Heights, San Francisco, CA
+Price: $3,000,000
+Bedrooms: 5
+Bathrooms: 4
+Size: 4,500 sqft
+Description: Stunning Victorian home with bay views. Grand foyer, formal dining room, and landscaped garden.
+Neighborhood Description: Pacific Heights is an affluent neighborhood in San Francisco known for its historic mansions, scenic views, and upscale shops and restaurants.
+
+7. Neighborhood: River North, Chicago, IL
+Price: $600,000
+Bedrooms: 2
+Bathrooms: 2
+Size: 1,500 sqft
+Description: Modern condo with skyline views. Open concept living area, gourmet kitchen, and spacious bedrooms.
+Neighborhood Description: River North is a trendy neighborhood in Chicago known for its art galleries, trendy bars, and upscale dining options.
+
+8. Neighborhood: Brooklyn Heights, Brooklyn, NY
+Price: $1,800,000
+Bedrooms: 4
+Bathrooms: 3
+Size: 2,800 sqft
+Description: Renovated brownstone with original details. Chef's kitchen, rooftop deck, and landscaped garden.
+Neighborhood Description: Brooklyn Heights is a historic neighborhood in Brooklyn known for its tree-lined streets, historic homes, and stunning views of the Manhattan skyline.
+
+9. Neighborhood: West Hollywood, Los Angeles, CA
+Price: $1,700,000
+Bedrooms: 3
+Bathrooms: 2.5
+Size: 2,000 sqft
+Description: Contemporary townhouse with designer finishes. Open floor plan, private rooftop deck, and attached garage.
+Neighborhood Description: West Hollywood is a trendy and vibrant neighborhood in Los Angeles known for its nightlife, shopping, and diverse dining options.
+
+10. Neighborhood: Georgetown, Washington D.C.
+Price: $2,300,000
+Bedrooms: 6
+Bathrooms: 4.5
+Size: 3,800 sqft
+Description: Historic townhouse with modern updates. Formal living and dining rooms, gourmet kitchen, and landscaped courtyard.
+Neighborhood Description: Georgetown is a charming and historic neighborhood in D.C. known for its cobblestone streets, upscale shops, and waterfront views.
